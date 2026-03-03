@@ -1,0 +1,15 @@
+name = "dsa-bot"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+[triggers]
+# Every 5 min: poll all platforms | Sunday 3:30 PM UTC (9 PM IST): weekly summary
+crons = ["*/5 * * * *", "30 15 * * SUN"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dsa-tracker"
+database_id = "97ff25a2-5fff-4066-a327-4ef1ec7801ea"
+
+[vars]
+WEBHOOK_SECRET = "b285d88fcd05bf48ce71fac09507aa33"

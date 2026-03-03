@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.wrangler/
+.claude/
+
+# ⚠️ SECRETS — never commit these
+.dev.vars
